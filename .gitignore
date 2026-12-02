@@ -1,0 +1,7 @@
+# OASIS-2 data is covered by the OASIS Data Use Agreement - not redistributed
+data/oasis2/*.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+~$*
